@@ -3,13 +3,13 @@
  * Plugin Name: QT Funded Live Spreads
  * Description: Live spreads widget for QT Funded using MetaAPI with WP-Cron background refresh and cache-only rendering.
  * Version: 1.0.0
- * Author: OpenAI
+ * Author: Ravi
  * Text Domain: qtf-spreads
  * Requires at least: 6.0
  * Requires PHP: 7.4
  */
 
-if (! defined('ABSPATH')) {
+if (!defined('ABSPATH')) {
     exit;
 }
 
@@ -30,7 +30,8 @@ require_once QTF_SPREADS_DIR . 'includes/class-qtf-spreads-cron.php';
 require_once QTF_SPREADS_DIR . 'includes/class-qtf-spreads-renderer.php';
 require_once QTF_SPREADS_DIR . 'includes/class-qtf-spreads-rest.php';
 
-function qtf_spreads_bootstrap() {
+function qtf_spreads_bootstrap()
+{
     $plugin = new QTF_Spreads_Plugin();
     $plugin->init();
     return $plugin;
